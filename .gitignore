@@ -1,0 +1,12 @@
+# Fichiers compiles
+*.o
+*.exe
+calculatrice
+
+# Dossiers de build Code::Blocks
+bin/
+obj/
+
+# Fichiers temporaires Code::Blocks
+*.layout
+*.depend
