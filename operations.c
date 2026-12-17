@@ -21,3 +21,12 @@ float division(int a, int b) {
     }
     return (float)a / b;   // division décimale (10/4 = 2.50 et non 2)
 }
+
+int puissance(int base, int exposant) {
+    int resultat = 1;
+    int i;
+    for (i = 0; i < exposant; i++) {
+        resultat = resultat * base;
+    }
+    return resultat;
+}
