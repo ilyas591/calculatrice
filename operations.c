@@ -15,10 +15,9 @@ int multiplication(int a, int b)
     return a * b;
 }
 
-float division(int a, int b)
-{
-    if (b == 0)
-        return 0;
-
-    return (float)a / b;
+float division(int a, int b) {
+    if (b == 0) {
+        return 0;   // évite la division par zéro
+    }
+    return (float)a / b;   // division décimale (10/4 = 2.50 et non 2)
 }
