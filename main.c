@@ -6,7 +6,7 @@ int main()
 {
     int x = 10, y = 5;
 
-    printf("=== Calculatrice basique ===\n");
+    printf("=== Ma calculatrice en C ===\n");
     printf("Valeurs initiales : x = %d, y = %d\n", x, y);
 
     printf("Addition : %d + %d = %d\n", x, y, addition(x,y));
