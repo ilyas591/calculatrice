@@ -25,5 +25,6 @@ int main()
     printf("Division : %d / %d = %.2f\n", x, y, division(x,y));
     printf("Puissance : %d ^ %d = %d\n", 2, 3, puissance(2, 3));
 // Modification par ilyas
+    // Modification faite par le collaborateur
     return 0;
 }
